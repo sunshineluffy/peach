@@ -2,11 +2,6 @@ name: Star History
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '43 5 * * *'
-  push:
-    branches: [master]
-    paths: [.github/workflows/star-history.yml, scripts/render_star_history.py]
 
 permissions:
   contents: read
